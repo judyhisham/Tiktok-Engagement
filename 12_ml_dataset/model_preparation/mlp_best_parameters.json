@@ -1,0 +1,29 @@
+{
+    "model": "Multi-Layer Perceptron",
+    "hidden_layers": [
+        128,
+        64,
+        32
+    ],
+    "activation": "ReLU",
+    "output_activation": "Linear",
+    "optimizer": "Adam",
+    "initial_learning_rate": 0.001,
+    "scheduler": "ReduceLROnPlateau",
+    "scheduler_monitor": "val_loss",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 5,
+    "validation_size": 0.2,
+    "early_stopping_patience": 10,
+    "dropout_rates": [
+        0.3,
+        0.2,
+        0.1
+    ],
+    "epochs": 200,
+    "batch_size": 256,
+    "random_state": 42,
+    "target_transformation": "log1p",
+    "epochs_completed": 69,
+    "best_validation_loss": 1.179566740989685
+}
