@@ -24,6 +24,6 @@
     "batch_size": 256,
     "random_state": 42,
     "target_transformation": "log1p",
-    "epochs_completed": 69,
-    "best_validation_loss": 1.179566740989685
+    "epochs_completed": 123,
+    "best_validation_loss": 1.1388695240020752
 }

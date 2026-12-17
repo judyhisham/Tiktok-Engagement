@@ -1,0 +1,4 @@
+﻿table,key_columns,total_rows,unique_keys,duplicate_rows,missing_key_rows
+videos,video_id,209543,209543,0,0
+engagement_daily,video_id + date,6068955,6068955,0,0
+creator_daily,author_id + date,278433,278433,0,0
