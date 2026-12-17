@@ -1,0 +1,4 @@
+12_ml_dataset/text_embeddings/*.npy
+
+# Ignore generated embedding files
+12_ml_dataset/text_embeddings/*.npy
